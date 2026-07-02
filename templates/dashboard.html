@@ -1,0 +1,133 @@
+{% extends 'base/base.html' %}
+
+{% block contenido %}
+
+<div class="text-center mb-5">
+
+<h2 class="text-primary fw-bold">
+
+<i class="bi bi-shield-lock-fill"></i>
+
+SISTEMA DE SEGURIDAD INFORMÁTICA
+
+</h2>
+
+<h5 class="text-danger">
+
+Protección de Datos Personales
+
+</h5>
+
+<p>
+
+Estudiantes de Primer Año - Ingeniería de Sistemas UPEA
+
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="card bg-primary text-white">
+
+<div class="card-body text-center">
+
+<h4>Usuarios Registrados</h4>
+
+<h1>{{ total_usuarios }}</h1>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="card bg-danger text-white">
+
+<div class="card-body text-center">
+
+<h4>Registros Protegidos</h4>
+
+<h1>{{ total_estudiantes }}</h1>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card mt-4">
+
+<div class="card-header bg-dark text-white">
+
+Estado del Sistema
+
+</div>
+
+<div class="card-body">
+
+<table class="table">
+
+<tr>
+
+<td>Framework</td>
+
+<td>Django</td>
+
+</tr>
+
+<tr>
+
+<td>Base de Datos</td>
+
+<td>PostgreSQL</td>
+
+</tr>
+
+<tr>
+
+<td>IDE</td>
+
+<td>Visual Studio Code</td>
+
+</tr>
+
+<tr>
+
+    <td>Estado del Sistema</td>
+
+    <td class="text-success fw-bold">
+
+        ✔ Funcionando correctamente
+
+    </td>
+
+</tr>
+
+<tr>
+
+    <td>Seguridad</td>
+
+    <td class="text-success fw-bold">
+
+        ✔ Datos protegidos
+
+    </td>
+
+</tr>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}

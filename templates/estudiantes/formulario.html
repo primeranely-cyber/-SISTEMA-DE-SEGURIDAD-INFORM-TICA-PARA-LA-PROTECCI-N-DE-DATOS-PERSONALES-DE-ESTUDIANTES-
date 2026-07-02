@@ -1,0 +1,39 @@
+{% extends 'base/base.html' %}
+
+{% block contenido %}
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="card-header bg-primary text-white">
+
+            <h3>Registrar Estudiante</h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+                {{ formulario.as_p }}
+
+                <button type="submit" class="btn btn-success">
+                    Guardar
+                </button>
+
+                <a href="{% url 'estudiantes' %}" class="btn btn-secondary">
+                    Cancelar
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

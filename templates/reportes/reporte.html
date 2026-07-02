@@ -1,0 +1,93 @@
+{% extends 'base/base.html' %}
+
+{% block contenido %}
+
+<div class="container">
+
+<div class="card shadow">
+
+<div class="card-header bg-primary text-white">
+
+<h3>
+
+<i class="bi bi-file-earmark-bar-graph"></i>
+
+Reporte General del Sistema
+
+</h3>
+
+</div>
+
+<div class="card-body">
+
+<table class="table table-bordered">
+
+<tr>
+
+<th>Usuarios Registrados</th>
+
+<td>{{ usuarios }}</td>
+
+</tr>
+
+<tr>
+
+<th>Registros Protegidos</th>
+
+<td>{{ estudiantes }}</td>
+
+</tr>
+
+<tr>
+
+<th>Framework</th>
+
+<td>Django</td>
+
+</tr>
+
+<tr>
+
+<th>Base de Datos</th>
+
+<td>PostgreSQL</td>
+
+</tr>
+
+<tr>
+
+<th>Universidad</th>
+
+<td>Universidad Pública de El Alto</td>
+
+</tr>
+
+<tr>
+
+<th>Carrera</th>
+
+<td>Ingeniería de Sistemas</td>
+
+</tr>
+
+</table>
+
+<div class="text-center mt-4">
+
+<button onclick="window.print()" class="btn btn-danger">
+
+<i class="bi bi-printer-fill"></i>
+
+Imprimir Reporte
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
